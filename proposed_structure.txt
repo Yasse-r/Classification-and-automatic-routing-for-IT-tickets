@@ -1,0 +1,19 @@
+
+ticket_router/
+├── app/                  # interface only (Streamlit)
+│   └── main.py
+├── src/                  # logic only (no UI code here)
+│   ├── __init__.py
+│   ├── config.py
+│   ├── preprocess.py     # raw -> processed
+│   ├── train.py
+│   └── predict.py
+├── data/
+│   ├── raw/              # original tickets, never modified
+│   └── processed/        # cleaned data used for training
+├── models/               # trained .joblib files
+├── reports/              # metrics + confusion matrices
+├── tests/
+├── README.md
+├── requirements.txt
+└── .gitignore
