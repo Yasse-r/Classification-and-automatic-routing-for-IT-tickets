@@ -1,0 +1,301 @@
+id,texte,categorie,priorite,equipe
+1,"Madame, Monsieur, la connexion est instable depuis ce matin depuis quelques jours quand vous aurez le temps",Réseau,Basse,Équipe Réseau
+2,"Bonjour, l'authentification à deux facteurs ne fonctionne pas depuis hier bloquant pour toute l'équipe Pouvez-vous intervenir rapidement ?",Compte & Accès,Haute,Support Sécurité/Comptes
+3,"Salut, le câble réseau est débranché et le port ne répond pas toute la salle est concernée Cordialement.",Réseau,Haute,Équipe Réseau
+4,"Madame, Monsieur, le wifi est très lent tout à l'heure bloquant pour toute l'équipe Cordialement.",Réseau,Haute,Équipe Réseau
+5,"Salut, je souhaite changer les permissions de mon compte depuis lundi avant la réunion de direction Cordialement.",Compte & Accès,Haute,Support Sécurité/Comptes
+6,"Madame, Monsieur, pas d'accès à internet depuis ce matin",Réseau,Moyenne,Équipe Réseau
+7,mon compte est verrouillé après plusieurs essais depuis lundi cordialement.,Compte & Accès,Moyenne,Support Sécurité/Comptes
+8,"Bonsoir, bruit anormal venant du disque dur depuis quelques jours urgent",Matériel,Haute,Support Matériel
+9,"madame, monsieur, les invitations de réunion n'arrivent pas simple question",Messagerie,Basse,Équipe Messagerie
+10,je n'arrive pas à configurer ma messagerie sur mon téléphone ce matin toute la salle est concernée,Messagerie,Haute,Équipe Messagerie
+11,Urgent : j'ai besoin d'installer un logiciel de PDF Cordialement.,Logiciel,Moyenne,Support Applicatif
+12,"madame, monsieur, l'adresse ip n'est pas attribuée automatiquement depuis ce matin merci d'avance.",Réseau,Moyenne,Équipe Réseau
+13,le navigateur se bloque sur la page Merci d'avance.,Logiciel,Moyenne,Support Applicatif
+14,"Salut, je souhaite changer les permissions de mon compte tout à l'heure Merci de votre aide.",Compte & Accès,Moyenne,Support Sécurité/Comptes
+15,coupures internet répétées ce matin à planifier merci.,Réseau,Basse,Équipe Réseau
+16,"Svp, je n'ai pas accès au dossier partagé du service depuis hier quand vous aurez le temps Pouvez-vous intervenir rapidement ?",Compte & Accès,Basse,Support Sécurité/Comptes
+17,la souris est en panne tout à l'heure Merci d'avance.,Matériel,Moyenne,Support Matériel
+18,l'authentification à deux facteurs ne fonctionne pas depuis hier,Compte & Accès,Moyenne,Support Sécurité/Comptes
+19,"Madame, Monsieur, le câble réseau est débranché et le port ne répond pas depuis quelques jours",Réseau,Moyenne,Équipe Réseau
+20,Urgent : la batterie ne se charge plus depuis ce matin pas urgent Merci de votre aide.,Matériel,Basse,Support Matériel
+21,le projecteur de la salle ne s'allume pas à planifier,Matériel,Basse,Support Matériel
+22,Urgent : erreur lors de l'envoi : serveur de messagerie injoignable depuis quelques jours toute la salle est concernée,Messagerie,Haute,Équipe Messagerie
+23,"Bonjour, il faut remplacer le toner de l'imprimante depuis ce matin toute la salle est concernée",Matériel,Haute,Support Matériel
+24,outlook ne se synchronise plus tout à l'heure à planifier pouvez-vous intervenir rapidement ?,Messagerie,Basse,Équipe Messagerie
+25,"Bonjour, impossible d'installer la nouvelle version de l'application tout à l'heure pas urgent C'est bloquant pour mon travail.",Logiciel,Basse,Support Applicatif
+26,urgent : la mise à jour de windows échoue tout à l'heure merci de votre aide.,Logiciel,Moyenne,Support Applicatif
+27,"bonsoir, mes droits d'accès à l'application ont été supprimés depuis lundi",Compte & Accès,Moyenne,Support Sécurité/Comptes
+28,le DNS ne résout plus les noms de domaine depuis lundi Pouvez-vous intervenir rapidement ?,Réseau,Moyenne,Équipe Réseau
+29,"Bonsoir, mon ordinateur ne démarre plus depuis lundi Merci.",Matériel,Moyenne,Support Matériel
+30,"madame, monsieur, le dns ne résout plus les noms de domaine depuis hier c'est bloquant pour mon travail.",Réseau,Moyenne,Équipe Réseau
+31,"Madame, Monsieur, le scanner est bloqué avec un bourrage papier depuis ce matin C'est bloquant pour mon travail.",Matériel,Moyenne,Support Matériel
+32,"Bonjour, le logiciel de gestion affiche une erreur au démarrage ce matin Merci d'avance.",Logiciel,Moyenne,Support Applicatif
+33,Urgent : la batterie ne se charge plus C'est bloquant pour mon travail.,Matériel,Moyenne,Support Matériel
+34,"Bonjour, Word est très lent",Logiciel,Moyenne,Support Applicatif
+35,"Bonsoir, le calendrier partagé ne s'affiche pas",Messagerie,Moyenne,Équipe Messagerie
+36,"madame, monsieur, mes droits d'accès à l'application ont été supprimés depuis ce matin",Compte & Accès,Moyenne,Support Sécurité/Comptes
+37,"svp, il faut remplacer le toner de l'imprimante tout à l'heure c'est bloquant pour mon travail.",Matériel,Moyenne,Support Matériel
+38,"bonjour, la mise à jour de windows échoue depuis ce matin",Logiciel,Moyenne,Support Applicatif
+39,"Madame, Monsieur, le navigateur se bloque sur la page depuis lundi Merci d'avance.",Logiciel,Moyenne,Support Applicatif
+40,"Bonsoir, j'ai oublié mon mot de passe ce matin en production C'est bloquant pour mon travail.",Compte & Accès,Haute,Support Sécurité/Comptes
+41,"Bonjour, la souris est en panne ce matin bloquant pour toute l'équipe Pouvez-vous intervenir rapidement ?",Matériel,Haute,Support Matériel
+42,"Salut, le DNS ne résout plus les noms de domaine depuis quelques jours pas urgent Cordialement.",Réseau,Basse,Équipe Réseau
+43,word est très lent depuis lundi merci.,Logiciel,Moyenne,Support Applicatif
+44,"svp, le logiciel de gestion affiche une erreur au démarrage depuis ce matin merci.",Logiciel,Moyenne,Support Applicatif
+45,"Salut, impossible d'installer la nouvelle version de l'application depuis hier",Logiciel,Moyenne,Support Applicatif
+46,les invitations de réunion n'arrivent pas depuis lundi Merci.,Messagerie,Moyenne,Équipe Messagerie
+47,"Bonjour, erreur lors de l'envoi : serveur de messagerie injoignable depuis ce matin pas urgent Cordialement.",Messagerie,Basse,Équipe Messagerie
+48,"Bonjour, mes droits d'accès à l'application ont été supprimés",Compte & Accès,Moyenne,Support Sécurité/Comptes
+49,"salut, outlook ne se synchronise plus depuis hier quand vous aurez le temps merci de votre aide.",Messagerie,Basse,Équipe Messagerie
+50,le wifi est très lent depuis quelques jours merci de votre aide.,Réseau,Moyenne,Équipe Réseau
+51,"Madame, Monsieur, mon ordinateur ne démarre plus depuis quelques jours",Matériel,Moyenne,Support Matériel
+52,"bonsoir, je n'arrive pas à configurer ma messagerie sur mon téléphone depuis quelques jours",Messagerie,Moyenne,Équipe Messagerie
+53,"Bonsoir, le projecteur de la salle ne s'allume pas en production Merci de votre aide.",Matériel,Haute,Support Matériel
+54,"Svp, l'authentification à deux facteurs ne fonctionne pas depuis ce matin C'est bloquant pour mon travail.",Compte & Accès,Moyenne,Support Sécurité/Comptes
+55,"Bonjour, la connexion est instable depuis ce matin depuis hier Pouvez-vous intervenir rapidement ?",Réseau,Moyenne,Équipe Réseau
+56,"Madame, Monsieur, le projecteur de la salle ne s'allume pas depuis quelques jours Merci d'avance.",Matériel,Moyenne,Support Matériel
+57,Urgent : impossible d'envoyer un email avec pièce jointe Merci de votre aide.,Messagerie,Moyenne,Équipe Messagerie
+58,"Bonsoir, l'adresse IP n'est pas attribuée automatiquement toute la salle est concernée Pouvez-vous intervenir rapidement ?",Réseau,Haute,Équipe Réseau
+59,"Svp, la batterie ne se charge plus C'est bloquant pour mon travail.",Matériel,Moyenne,Support Matériel
+60,"salut, le projecteur de la salle ne s'allume pas tout à l'heure à planifier merci.",Matériel,Basse,Support Matériel
+61,les invitations de réunion n'arrivent pas Merci d'avance.,Messagerie,Moyenne,Équipe Messagerie
+62,"Bonjour, je n'ai pas accès au dossier partagé du service depuis lundi Merci.",Compte & Accès,Moyenne,Support Sécurité/Comptes
+63,"madame, monsieur, je ne reçois plus mes emails depuis lundi",Messagerie,Moyenne,Équipe Messagerie
+64,"Bonjour, le navigateur se bloque sur la page depuis hier Pouvez-vous intervenir rapidement ?",Logiciel,Moyenne,Support Applicatif
+65,"bonjour, demande d'accès à la base de données depuis quelques jours cordialement.",Compte & Accès,Moyenne,Support Sécurité/Comptes
+66,demande d'accès à la base de données avant la réunion de direction Merci de votre aide.,Compte & Accès,Haute,Support Sécurité/Comptes
+67,"Salut, Word est très lent pas urgent C'est bloquant pour mon travail.",Logiciel,Basse,Support Applicatif
+68,je ne reçois plus mes emails depuis lundi avant la réunion de direction merci de votre aide.,Messagerie,Haute,Équipe Messagerie
+69,"Madame, Monsieur, demande de création de compte pour un nouvel employé depuis hier à planifier C'est bloquant pour mon travail.",Compte & Accès,Basse,Support Sécurité/Comptes
+70,urgent : la mise à jour de windows échoue c'est bloquant pour mon travail.,Logiciel,Moyenne,Support Applicatif
+71,"madame, monsieur, demande d'accès à la base de données depuis hier merci d'avance.",Compte & Accès,Moyenne,Support Sécurité/Comptes
+72,la connexion est instable depuis ce matin depuis quelques jours,Réseau,Moyenne,Équipe Réseau
+73,"Salut, l'authentification à deux facteurs ne fonctionne pas tout à l'heure Merci.",Compte & Accès,Moyenne,Support Sécurité/Comptes
+74,"svp, la souris est en panne depuis quelques jours merci.",Matériel,Moyenne,Support Matériel
+75,"madame, monsieur, le câble réseau est débranché et le port ne répond pas depuis ce matin urgent",Réseau,Haute,Équipe Réseau
+76,il faut remplacer le toner de l'imprimante depuis lundi à planifier Pouvez-vous intervenir rapidement ?,Matériel,Basse,Support Matériel
+77,erreur lors de l'envoi : serveur de messagerie injoignable depuis lundi à planifier,Messagerie,Basse,Équipe Messagerie
+78,"bonsoir, je ne reçois plus mes emails",Messagerie,Moyenne,Équipe Messagerie
+79,"Bonsoir, le wifi est très lent depuis ce matin quand vous aurez le temps Merci d'avance.",Réseau,Basse,Équipe Réseau
+80,"Madame, Monsieur, mon identifiant n'est pas reconnu Merci d'avance.",Compte & Accès,Moyenne,Support Sécurité/Comptes
+81,"Bonjour, l'écran reste noir au démarrage depuis lundi Cordialement.",Matériel,Moyenne,Support Matériel
+82,Urgent : je dois réinitialiser mon mot de passe depuis quelques jours,Compte & Accès,Moyenne,Support Sécurité/Comptes
+83,"Madame, Monsieur, Outlook ne se synchronise plus C'est bloquant pour mon travail.",Messagerie,Moyenne,Équipe Messagerie
+84,Urgent : l'application plante au lancement pas urgent,Logiciel,Basse,Support Applicatif
+85,word est très lent depuis ce matin c'est bloquant pour mon travail.,Logiciel,Moyenne,Support Applicatif
+86,coupures internet répétées depuis quelques jours toute la salle est concernée merci d'avance.,Réseau,Haute,Équipe Réseau
+87,la mise à jour de Windows échoue depuis hier quand vous aurez le temps,Logiciel,Basse,Support Applicatif
+88,"svp, mon ordinateur ne démarre plus ce matin pouvez-vous intervenir rapidement ?",Matériel,Moyenne,Support Matériel
+89,"Bonjour, impossible d'envoyer un email avec pièce jointe",Messagerie,Moyenne,Équipe Messagerie
+90,"Bonsoir, la batterie ne se charge plus tout à l'heure Merci.",Matériel,Moyenne,Support Matériel
+91,"Bonsoir, l'écran reste noir au démarrage",Matériel,Moyenne,Support Matériel
+92,la connexion est instable depuis ce matin depuis quelques jours Merci.,Réseau,Moyenne,Équipe Réseau
+93,l'application plante au lancement tout à l'heure merci d'avance.,Logiciel,Moyenne,Support Applicatif
+94,urgent : le dns ne résout plus les noms de domaine tout à l'heure merci d'avance.,Réseau,Moyenne,Équipe Réseau
+95,"Svp, je n'ai pas accès au dossier partagé du service depuis hier Cordialement.",Compte & Accès,Moyenne,Support Sécurité/Comptes
+96,demande de création de compte pour un nouvel employé C'est bloquant pour mon travail.,Compte & Accès,Moyenne,Support Sécurité/Comptes
+97,Urgent : Word est très lent depuis ce matin bloquant pour toute l'équipe,Logiciel,Haute,Support Applicatif
+98,"Svp, impossible d'accéder au serveur de fichiers depuis le réseau depuis lundi Pouvez-vous intervenir rapidement ?",Réseau,Moyenne,Équipe Réseau
+99,"Bonjour, les invitations de réunion n'arrivent pas tout à l'heure bloquant pour toute l'équipe Cordialement.",Messagerie,Haute,Équipe Messagerie
+100,"bonsoir, les invitations de réunion n'arrivent pas",Messagerie,Moyenne,Équipe Messagerie
+101,impossible d'installer la nouvelle version de l'application ce matin avant la réunion de direction Cordialement.,Logiciel,Haute,Support Applicatif
+102,"Bonsoir, la mise à jour de Windows échoue ce matin Merci de votre aide.",Logiciel,Moyenne,Support Applicatif
+103,le scanner est bloqué avec un bourrage papier depuis quelques jours bloquant pour toute l'équipe c'est bloquant pour mon travail.,Matériel,Haute,Support Matériel
+104,"salut, l'adresse ip n'est pas attribuée automatiquement tout à l'heure cordialement.",Réseau,Moyenne,Équipe Réseau
+105,"bonjour, le switch du couloir ne fonctionne plus depuis lundi avant la réunion de direction c'est bloquant pour mon travail.",Réseau,Haute,Équipe Réseau
+106,"bonsoir, demande de création de compte pour un nouvel employé depuis quelques jours à planifier cordialement.",Compte & Accès,Basse,Support Sécurité/Comptes
+107,mes messages partent dans les spams quand vous aurez le temps,Messagerie,Basse,Équipe Messagerie
+108,le câble réseau est débranché et le port ne répond pas C'est bloquant pour mon travail.,Réseau,Moyenne,Équipe Réseau
+109,"Bonjour, je n'arrive pas à me connecter au wifi depuis ce matin C'est bloquant pour mon travail.",Réseau,Moyenne,Équipe Réseau
+110,"madame, monsieur, outlook ne se synchronise plus quand vous aurez le temps",Messagerie,Basse,Équipe Messagerie
+111,la souris est en panne depuis ce matin bloquant pour toute l'équipe cordialement.,Matériel,Haute,Support Matériel
+112,urgent : erreur lors de l'envoi : serveur de messagerie injoignable depuis quelques jours simple question c'est bloquant pour mon travail.,Messagerie,Basse,Équipe Messagerie
+113,"Salut, impossible d'envoyer un email avec pièce jointe depuis lundi",Messagerie,Moyenne,Équipe Messagerie
+114,"salut, erreur lors de l'envoi : serveur de messagerie injoignable depuis hier simple question pouvez-vous intervenir rapidement ?",Messagerie,Basse,Équipe Messagerie
+115,"Bonsoir, le clavier ne répond plus tout à l'heure urgent Merci d'avance.",Matériel,Haute,Support Matériel
+116,"salut, outlook ne se synchronise plus depuis quelques jours merci.",Messagerie,Moyenne,Équipe Messagerie
+117,"bonjour, mon pc portable surchauffe et s'éteint tout seul depuis ce matin urgent pouvez-vous intervenir rapidement ?",Matériel,Haute,Support Matériel
+118,"Bonjour, l'adresse IP n'est pas attribuée automatiquement pas urgent Cordialement.",Réseau,Basse,Équipe Réseau
+119,"Salut, je souhaite changer les permissions de mon compte tout à l'heure Pouvez-vous intervenir rapidement ?",Compte & Accès,Moyenne,Support Sécurité/Comptes
+120,urgent : la liste de diffusion du service ne fonctionne plus depuis ce matin cordialement.,Messagerie,Moyenne,Équipe Messagerie
+121,mon identifiant n'est pas reconnu Cordialement.,Compte & Accès,Moyenne,Support Sécurité/Comptes
+122,"bonjour, mes droits d'accès à l'application ont été supprimés",Compte & Accès,Moyenne,Support Sécurité/Comptes
+123,impossible d'envoyer un email avec pièce jointe depuis lundi en production,Messagerie,Haute,Équipe Messagerie
+124,je souhaite changer les permissions de mon compte tout à l'heure urgent C'est bloquant pour mon travail.,Compte & Accès,Haute,Support Sécurité/Comptes
+125,urgent : mon pc portable surchauffe et s'éteint tout seul depuis lundi c'est bloquant pour mon travail.,Matériel,Moyenne,Support Matériel
+126,"bonjour, j'ai besoin d'installer un logiciel de pdf merci.",Logiciel,Moyenne,Support Applicatif
+127,"Salut, il faut remplacer le toner de l'imprimante depuis hier avant la réunion de direction",Matériel,Haute,Support Matériel
+128,"Svp, mon ordinateur ne démarre plus depuis quelques jours bloquant pour toute l'équipe",Matériel,Haute,Support Matériel
+129,le switch du couloir ne fonctionne plus depuis ce matin,Réseau,Moyenne,Équipe Réseau
+130,demande de création de compte pour un nouvel employé depuis quelques jours pas urgent Merci de votre aide.,Compte & Accès,Basse,Support Sécurité/Comptes
+131,les invitations de réunion n'arrivent pas tout à l'heure merci de votre aide.,Messagerie,Moyenne,Équipe Messagerie
+132,"Bonjour, la liste de diffusion du service ne fonctionne plus tout à l'heure Cordialement.",Messagerie,Moyenne,Équipe Messagerie
+133,urgent : erreur lors de l'envoi : serveur de messagerie injoignable depuis lundi merci d'avance.,Messagerie,Moyenne,Équipe Messagerie
+134,"Bonjour, Outlook ne se synchronise plus tout à l'heure toute la salle est concernée Merci.",Messagerie,Haute,Équipe Messagerie
+135,"Svp, le scanner est bloqué avec un bourrage papier Merci de votre aide.",Matériel,Moyenne,Support Matériel
+136,"Bonjour, mon compte est verrouillé après plusieurs essais depuis ce matin à planifier",Compte & Accès,Basse,Support Sécurité/Comptes
+137,mon pc portable surchauffe et s'éteint tout seul bloquant pour toute l'équipe,Matériel,Haute,Support Matériel
+138,mon compte est verrouillé après plusieurs essais depuis lundi à planifier Merci d'avance.,Compte & Accès,Basse,Support Sécurité/Comptes
+139,Urgent : bruit anormal venant du disque dur à planifier Cordialement.,Matériel,Basse,Support Matériel
+140,"Svp, je n'arrive pas à configurer ma messagerie sur mon téléphone depuis quelques jours Cordialement.",Messagerie,Moyenne,Équipe Messagerie
+141,"Salut, le wifi est très lent Merci d'avance.",Réseau,Moyenne,Équipe Réseau
+142,"Madame, Monsieur, bruit anormal venant du disque dur Merci d'avance.",Matériel,Moyenne,Support Matériel
+143,"Madame, Monsieur, le scanner est bloqué avec un bourrage papier Merci.",Matériel,Moyenne,Support Matériel
+144,le switch du couloir ne fonctionne plus depuis lundi,Réseau,Moyenne,Équipe Réseau
+145,"Madame, Monsieur, demande d'accès à la base de données depuis lundi",Compte & Accès,Moyenne,Support Sécurité/Comptes
+146,"Madame, Monsieur, le switch du couloir ne fonctionne plus depuis ce matin Merci d'avance.",Réseau,Moyenne,Équipe Réseau
+147,"bonjour, je n'ai pas accès au dossier partagé du service depuis ce matin simple question cordialement.",Compte & Accès,Basse,Support Sécurité/Comptes
+148,l'application plante au lancement depuis hier en production merci.,Logiciel,Haute,Support Applicatif
+149,"Svp, pas d'accès à internet depuis hier C'est bloquant pour mon travail.",Réseau,Moyenne,Équipe Réseau
+150,urgent : bruit anormal venant du disque dur,Matériel,Moyenne,Support Matériel
+151,Urgent : la souris est en panne depuis hier Merci d'avance.,Matériel,Moyenne,Support Matériel
+152,je n'arrive pas à me connecter au wifi ce matin urgent,Réseau,Haute,Équipe Réseau
+153,l'adresse IP n'est pas attribuée automatiquement depuis hier,Réseau,Moyenne,Équipe Réseau
+154,"bonjour, ma boîte mail est pleine ce matin quand vous aurez le temps merci.",Messagerie,Basse,Équipe Messagerie
+155,mon compte est verrouillé après plusieurs essais Merci de votre aide.,Compte & Accès,Moyenne,Support Sécurité/Comptes
+156,"Bonsoir, le DNS ne résout plus les noms de domaine depuis quelques jours toute la salle est concernée Cordialement.",Réseau,Haute,Équipe Réseau
+157,"Salut, la batterie ne se charge plus C'est bloquant pour mon travail.",Matériel,Moyenne,Support Matériel
+158,"Madame, Monsieur, mon PC portable surchauffe et s'éteint tout seul C'est bloquant pour mon travail.",Matériel,Moyenne,Support Matériel
+159,impossible d'accéder au serveur de fichiers depuis le réseau depuis ce matin Merci.,Réseau,Moyenne,Équipe Réseau
+160,"bonjour, je n'ai pas accès au dossier partagé du service avant la réunion de direction pouvez-vous intervenir rapidement ?",Compte & Accès,Haute,Support Sécurité/Comptes
+161,la souris est en panne tout à l'heure merci.,Matériel,Moyenne,Support Matériel
+162,"Bonjour, Excel se ferme tout seul quand j'ouvre un fichier depuis ce matin simple question",Logiciel,Basse,Support Applicatif
+163,le calendrier partagé ne s'affiche pas en production Merci.,Messagerie,Haute,Équipe Messagerie
+164,"Madame, Monsieur, demande d'accès à la base de données depuis hier quand vous aurez le temps",Compte & Accès,Basse,Support Sécurité/Comptes
+165,"Bonjour, la mise à jour de Windows échoue quand vous aurez le temps Cordialement.",Logiciel,Basse,Support Applicatif
+166,je souhaite changer les permissions de mon compte c'est bloquant pour mon travail.,Compte & Accès,Moyenne,Support Sécurité/Comptes
+167,"Bonjour, erreur lors de l'envoi : serveur de messagerie injoignable depuis hier bloquant pour toute l'équipe C'est bloquant pour mon travail.",Messagerie,Haute,Équipe Messagerie
+168,"bonjour, le câble réseau est débranché et le port ne répond pas tout à l'heure merci d'avance.",Réseau,Moyenne,Équipe Réseau
+169,"Bonjour, je dois réinitialiser mon mot de passe depuis ce matin",Compte & Accès,Moyenne,Support Sécurité/Comptes
+170,"Svp, l'adresse IP n'est pas attribuée automatiquement à planifier Pouvez-vous intervenir rapidement ?",Réseau,Basse,Équipe Réseau
+171,urgent : je souhaite changer les permissions de mon compte,Compte & Accès,Moyenne,Support Sécurité/Comptes
+172,le logiciel de gestion affiche une erreur au démarrage ce matin Merci.,Logiciel,Moyenne,Support Applicatif
+173,"Bonjour, la connexion est instable depuis ce matin tout à l'heure Merci d'avance.",Réseau,Moyenne,Équipe Réseau
+174,"Madame, Monsieur, le logiciel de gestion affiche une erreur au démarrage depuis ce matin à planifier Merci.",Logiciel,Basse,Support Applicatif
+175,"Bonjour, impossible d'envoyer un email avec pièce jointe depuis lundi urgent Merci.",Messagerie,Haute,Équipe Messagerie
+176,le câble réseau est débranché et le port ne répond pas depuis quelques jours pas urgent Pouvez-vous intervenir rapidement ?,Réseau,Basse,Équipe Réseau
+177,"bonsoir, l'authentification à deux facteurs ne fonctionne pas depuis hier quand vous aurez le temps cordialement.",Compte & Accès,Basse,Support Sécurité/Comptes
+178,Urgent : le switch du couloir ne fonctionne plus depuis quelques jours bloquant pour toute l'équipe Merci.,Réseau,Haute,Équipe Réseau
+179,"Bonjour, l'imprimante ne imprime plus depuis lundi en production Merci de votre aide.",Matériel,Haute,Support Matériel
+180,Outlook ne se synchronise plus ce matin avant la réunion de direction Cordialement.,Messagerie,Haute,Équipe Messagerie
+181,"Salut, les invitations de réunion n'arrivent pas depuis lundi",Messagerie,Moyenne,Équipe Messagerie
+182,urgent : coupures internet répétées toute la salle est concernée merci d'avance.,Réseau,Haute,Équipe Réseau
+183,"Madame, Monsieur, la connexion est instable depuis ce matin depuis lundi Merci de votre aide.",Réseau,Moyenne,Équipe Réseau
+184,j'ai oublié mon mot de passe tout à l'heure quand vous aurez le temps Cordialement.,Compte & Accès,Basse,Support Sécurité/Comptes
+185,"Salut, le calendrier partagé ne s'affiche pas tout à l'heure pas urgent",Messagerie,Basse,Équipe Messagerie
+186,pas d'accès à internet depuis lundi c'est bloquant pour mon travail.,Réseau,Moyenne,Équipe Réseau
+187,Urgent : Excel se ferme tout seul quand j'ouvre un fichier depuis hier urgent Cordialement.,Logiciel,Haute,Support Applicatif
+188,"Bonjour, je dois réinitialiser mon mot de passe simple question Merci d'avance.",Compte & Accès,Basse,Support Sécurité/Comptes
+189,Urgent : je n'arrive pas à configurer ma messagerie sur mon téléphone ce matin,Messagerie,Moyenne,Équipe Messagerie
+190,je n'arrive pas à me connecter au wifi depuis hier urgent pouvez-vous intervenir rapidement ?,Réseau,Haute,Équipe Réseau
+191,"Salut, le logiciel de gestion affiche une erreur au démarrage depuis quelques jours à planifier C'est bloquant pour mon travail.",Logiciel,Basse,Support Applicatif
+192,"Bonjour, je ne reçois plus mes emails depuis quelques jours Merci de votre aide.",Messagerie,Moyenne,Équipe Messagerie
+193,le calendrier partagé ne s'affiche pas tout à l'heure c'est bloquant pour mon travail.,Messagerie,Moyenne,Équipe Messagerie
+194,"Bonsoir, j'ai oublié mon mot de passe ce matin Cordialement.",Compte & Accès,Moyenne,Support Sécurité/Comptes
+195,Urgent : Word est très lent à planifier Pouvez-vous intervenir rapidement ?,Logiciel,Basse,Support Applicatif
+196,"Bonjour, bruit anormal venant du disque dur depuis quelques jours",Matériel,Moyenne,Support Matériel
+197,Urgent : l'antivirus bloque mon programme depuis lundi Merci.,Logiciel,Moyenne,Support Applicatif
+198,"Madame, Monsieur, le câble réseau est débranché et le port ne répond pas depuis quelques jours Cordialement.",Réseau,Moyenne,Équipe Réseau
+199,"Bonjour, les invitations de réunion n'arrivent pas depuis lundi bloquant pour toute l'équipe C'est bloquant pour mon travail.",Messagerie,Haute,Équipe Messagerie
+200,"Bonsoir, la liste de diffusion du service ne fonctionne plus depuis lundi Merci.",Messagerie,Moyenne,Équipe Messagerie
+201,Urgent : Excel se ferme tout seul quand j'ouvre un fichier depuis hier Merci d'avance.,Logiciel,Moyenne,Support Applicatif
+202,il faut remplacer le toner de l'imprimante depuis hier,Matériel,Moyenne,Support Matériel
+203,"Bonjour, j'ai oublié mon mot de passe à planifier C'est bloquant pour mon travail.",Compte & Accès,Basse,Support Sécurité/Comptes
+204,"Bonsoir, coupures internet répétées Cordialement.",Réseau,Moyenne,Équipe Réseau
+205,"svp, la liste de diffusion du service ne fonctionne plus depuis lundi pouvez-vous intervenir rapidement ?",Messagerie,Moyenne,Équipe Messagerie
+206,"Salut, Outlook ne se synchronise plus tout à l'heure C'est bloquant pour mon travail.",Messagerie,Moyenne,Équipe Messagerie
+207,"Svp, le navigateur se bloque sur la page ce matin Cordialement.",Logiciel,Moyenne,Support Applicatif
+208,urgent : je dois réinitialiser mon mot de passe ce matin pas urgent cordialement.,Compte & Accès,Basse,Support Sécurité/Comptes
+209,Urgent : je n'arrive pas à configurer ma messagerie sur mon téléphone ce matin C'est bloquant pour mon travail.,Messagerie,Moyenne,Équipe Messagerie
+210,"Bonjour, le logiciel de gestion affiche une erreur au démarrage à planifier C'est bloquant pour mon travail.",Logiciel,Basse,Support Applicatif
+211,Excel se ferme tout seul quand j'ouvre un fichier depuis lundi urgent Merci de votre aide.,Logiciel,Haute,Support Applicatif
+212,"Salut, mon ordinateur ne démarre plus tout à l'heure Merci d'avance.",Matériel,Moyenne,Support Matériel
+213,"madame, monsieur, erreur lors de l'envoi : serveur de messagerie injoignable merci d'avance.",Messagerie,Moyenne,Équipe Messagerie
+214,j'ai besoin d'installer un logiciel de pdf en production cordialement.,Logiciel,Haute,Support Applicatif
+215,urgent : je dois réinitialiser mon mot de passe merci de votre aide.,Compte & Accès,Moyenne,Support Sécurité/Comptes
+216,le clavier ne répond plus depuis lundi merci d'avance.,Matériel,Moyenne,Support Matériel
+217,"Bonjour, le wifi est très lent depuis hier Pouvez-vous intervenir rapidement ?",Réseau,Moyenne,Équipe Réseau
+218,Urgent : l'ERP affiche un message d'erreur lors de la validation depuis hier Merci.,Logiciel,Moyenne,Support Applicatif
+219,"Bonjour, l'adresse IP n'est pas attribuée automatiquement depuis quelques jours Cordialement.",Réseau,Moyenne,Équipe Réseau
+220,Urgent : je souhaite changer les permissions de mon compte C'est bloquant pour mon travail.,Compte & Accès,Moyenne,Support Sécurité/Comptes
+221,Urgent : le wifi est très lent depuis quelques jours pas urgent Pouvez-vous intervenir rapidement ?,Réseau,Basse,Équipe Réseau
+222,"Svp, Excel se ferme tout seul quand j'ouvre un fichier bloquant pour toute l'équipe Merci d'avance.",Logiciel,Haute,Support Applicatif
+223,"Svp, la liste de diffusion du service ne fonctionne plus depuis ce matin quand vous aurez le temps Merci.",Messagerie,Basse,Équipe Messagerie
+224,le clavier ne répond plus tout à l'heure pouvez-vous intervenir rapidement ?,Matériel,Moyenne,Support Matériel
+225,"Svp, Excel se ferme tout seul quand j'ouvre un fichier Merci de votre aide.",Logiciel,Moyenne,Support Applicatif
+226,"Bonjour, mon identifiant n'est pas reconnu depuis quelques jours",Compte & Accès,Moyenne,Support Sécurité/Comptes
+227,"Bonjour, impossible d'installer la nouvelle version de l'application depuis hier à planifier Pouvez-vous intervenir rapidement ?",Logiciel,Basse,Support Applicatif
+228,"Svp, la batterie ne se charge plus tout à l'heure pas urgent Merci de votre aide.",Matériel,Basse,Support Matériel
+229,je souhaite changer les permissions de mon compte depuis hier C'est bloquant pour mon travail.,Compte & Accès,Moyenne,Support Sécurité/Comptes
+230,"Bonjour, mon identifiant n'est pas reconnu ce matin",Compte & Accès,Moyenne,Support Sécurité/Comptes
+231,"Salut, demande d'accès à la base de données tout à l'heure Merci.",Compte & Accès,Moyenne,Support Sécurité/Comptes
+232,"bonsoir, demande de création de compte pour un nouvel employé ce matin pas urgent merci.",Compte & Accès,Basse,Support Sécurité/Comptes
+233,"Salut, l'antivirus bloque mon programme Merci de votre aide.",Logiciel,Moyenne,Support Applicatif
+234,"Madame, Monsieur, j'ai besoin d'installer un logiciel de PDF toute la salle est concernée C'est bloquant pour mon travail.",Logiciel,Haute,Support Applicatif
+235,"bonsoir, le clavier ne répond plus depuis quelques jours quand vous aurez le temps merci.",Matériel,Basse,Support Matériel
+236,"Bonjour, la connexion est instable depuis ce matin depuis hier en production C'est bloquant pour mon travail.",Réseau,Haute,Équipe Réseau
+237,"madame, monsieur, l'écran reste noir au démarrage tout à l'heure simple question c'est bloquant pour mon travail.",Matériel,Basse,Support Matériel
+238,mon ordinateur ne démarre plus merci de votre aide.,Matériel,Moyenne,Support Matériel
+239,la connexion VPN ne fonctionne plus ce matin avant la réunion de direction C'est bloquant pour mon travail.,Réseau,Haute,Équipe Réseau
+240,"bonjour, la mise à jour de windows échoue depuis lundi",Logiciel,Moyenne,Support Applicatif
+241,"bonjour, pas d'accès à internet depuis ce matin merci d'avance.",Réseau,Moyenne,Équipe Réseau
+242,"Svp, la souris est en panne en production",Matériel,Haute,Support Matériel
+243,"Svp, la mise à jour de Windows échoue ce matin à planifier Merci d'avance.",Logiciel,Basse,Support Applicatif
+244,"bonjour, il faut remplacer le toner de l'imprimante ce matin simple question merci.",Matériel,Basse,Support Matériel
+245,le calendrier partagé ne s'affiche pas tout à l'heure Pouvez-vous intervenir rapidement ?,Messagerie,Moyenne,Équipe Messagerie
+246,"Svp, mon ordinateur ne démarre plus quand vous aurez le temps Merci.",Matériel,Basse,Support Matériel
+247,"bonjour, le wifi est très lent depuis quelques jours en production c'est bloquant pour mon travail.",Réseau,Haute,Équipe Réseau
+248,Urgent : j'ai besoin d'installer un logiciel de PDF toute la salle est concernée Merci de votre aide.,Logiciel,Haute,Support Applicatif
+249,je dois réinitialiser mon mot de passe,Compte & Accès,Moyenne,Support Sécurité/Comptes
+250,Urgent : le logiciel de gestion affiche une erreur au démarrage depuis hier avant la réunion de direction Pouvez-vous intervenir rapidement ?,Logiciel,Haute,Support Applicatif
+251,"Bonsoir, le projecteur de la salle ne s'allume pas ce matin bloquant pour toute l'équipe Cordialement.",Matériel,Haute,Support Matériel
+252,la batterie ne se charge plus à planifier c'est bloquant pour mon travail.,Matériel,Basse,Support Matériel
+253,"Salut, Outlook ne se synchronise plus depuis lundi Cordialement.",Messagerie,Moyenne,Équipe Messagerie
+254,"Bonjour, mes messages partent dans les spams depuis lundi à planifier Pouvez-vous intervenir rapidement ?",Messagerie,Basse,Équipe Messagerie
+255,je souhaite changer les permissions de mon compte depuis quelques jours bloquant pour toute l'équipe Cordialement.,Compte & Accès,Haute,Support Sécurité/Comptes
+256,"Salut, mon compte est verrouillé après plusieurs essais ce matin bloquant pour toute l'équipe Merci d'avance.",Compte & Accès,Haute,Support Sécurité/Comptes
+257,"Bonjour, l'antivirus bloque mon programme Merci de votre aide.",Logiciel,Moyenne,Support Applicatif
+258,"Bonjour, mes droits d'accès à l'application ont été supprimés à planifier Cordialement.",Compte & Accès,Basse,Support Sécurité/Comptes
+259,"Bonjour, l'ERP affiche un message d'erreur lors de la validation simple question",Logiciel,Basse,Support Applicatif
+260,"salut, la connexion est instable depuis ce matin ce matin pas urgent",Réseau,Basse,Équipe Réseau
+261,urgent : impossible d'installer la nouvelle version de l'application tout à l'heure toute la salle est concernée merci d'avance.,Logiciel,Haute,Support Applicatif
+262,"bonsoir, word est très lent depuis hier toute la salle est concernée merci.",Logiciel,Haute,Support Applicatif
+263,les invitations de réunion n'arrivent pas ce matin pas urgent,Messagerie,Basse,Équipe Messagerie
+264,"bonjour, il faut remplacer le toner de l'imprimante ce matin pouvez-vous intervenir rapidement ?",Matériel,Moyenne,Support Matériel
+265,le projecteur de la salle ne s'allume pas tout à l'heure Merci.,Matériel,Moyenne,Support Matériel
+266,le câble réseau est débranché et le port ne répond pas depuis ce matin Merci d'avance.,Réseau,Moyenne,Équipe Réseau
+267,"Bonjour, mon compte est verrouillé après plusieurs essais ce matin Merci.",Compte & Accès,Moyenne,Support Sécurité/Comptes
+268,"bonjour, pas d'accès à internet depuis quelques jours",Réseau,Moyenne,Équipe Réseau
+269,"Bonsoir, j'ai besoin d'installer un logiciel de PDF depuis hier Pouvez-vous intervenir rapidement ?",Logiciel,Moyenne,Support Applicatif
+270,"Bonjour, la liste de diffusion du service ne fonctionne plus depuis hier pas urgent Merci de votre aide.",Messagerie,Basse,Équipe Messagerie
+271,demande de création de compte pour un nouvel employé tout à l'heure Pouvez-vous intervenir rapidement ?,Compte & Accès,Moyenne,Support Sécurité/Comptes
+272,"bonjour, demande d'accès à la base de données depuis lundi toute la salle est concernée merci de votre aide.",Compte & Accès,Haute,Support Sécurité/Comptes
+273,"bonjour, bruit anormal venant du disque dur depuis lundi",Matériel,Moyenne,Support Matériel
+274,"Bonjour, je n'arrive pas à configurer ma messagerie sur mon téléphone tout à l'heure",Messagerie,Moyenne,Équipe Messagerie
+275,"Bonjour, l'antivirus bloque mon programme tout à l'heure",Logiciel,Moyenne,Support Applicatif
+276,Urgent : impossible d'installer la nouvelle version de l'application depuis quelques jours Merci de votre aide.,Logiciel,Moyenne,Support Applicatif
+277,"Bonjour, la connexion VPN ne fonctionne plus depuis quelques jours Merci d'avance.",Réseau,Moyenne,Équipe Réseau
+278,"bonjour, bruit anormal venant du disque dur quand vous aurez le temps merci.",Matériel,Basse,Support Matériel
+279,"Salut, la mise à jour de Windows échoue ce matin Pouvez-vous intervenir rapidement ?",Logiciel,Moyenne,Support Applicatif
+280,mon compte est verrouillé après plusieurs essais depuis lundi pas urgent Merci de votre aide.,Compte & Accès,Basse,Support Sécurité/Comptes
+281,"salut, il faut remplacer le toner de l'imprimante tout à l'heure avant la réunion de direction cordialement.",Matériel,Haute,Support Matériel
+282,"bonjour, impossible d'installer la nouvelle version de l'application depuis ce matin quand vous aurez le temps cordialement.",Logiciel,Basse,Support Applicatif
+283,"Bonsoir, le switch du couloir ne fonctionne plus depuis ce matin quand vous aurez le temps Pouvez-vous intervenir rapidement ?",Réseau,Basse,Équipe Réseau
+284,bruit anormal venant du disque dur depuis ce matin pouvez-vous intervenir rapidement ?,Matériel,Moyenne,Support Matériel
+285,"Svp, le navigateur se bloque sur la page depuis lundi bloquant pour toute l'équipe Merci d'avance.",Logiciel,Haute,Support Applicatif
+286,j'ai oublié mon mot de passe Merci d'avance.,Compte & Accès,Moyenne,Support Sécurité/Comptes
+287,"Salut, le calendrier partagé ne s'affiche pas depuis lundi en production C'est bloquant pour mon travail.",Messagerie,Haute,Équipe Messagerie
+288,"bonjour, il faut remplacer le toner de l'imprimante depuis quelques jours",Matériel,Moyenne,Support Matériel
+289,les invitations de réunion n'arrivent pas Merci d'avance.,Messagerie,Moyenne,Équipe Messagerie
+290,"madame, monsieur, ma boîte mail est pleine depuis hier",Messagerie,Moyenne,Équipe Messagerie
+291,"madame, monsieur, outlook ne se synchronise plus simple question cordialement.",Messagerie,Basse,Équipe Messagerie
+292,mon compte est verrouillé après plusieurs essais depuis hier Merci de votre aide.,Compte & Accès,Moyenne,Support Sécurité/Comptes
+293,"Svp, j'ai besoin d'installer un logiciel de PDF depuis quelques jours urgent Merci.",Logiciel,Haute,Support Applicatif
+294,"Bonjour, l'ERP affiche un message d'erreur lors de la validation tout à l'heure Merci.",Logiciel,Moyenne,Support Applicatif
+295,"Bonjour, pas d'accès à internet depuis lundi",Réseau,Moyenne,Équipe Réseau
+296,"Bonsoir, impossible d'envoyer un email avec pièce jointe",Messagerie,Moyenne,Équipe Messagerie
+297,la mise à jour de Windows échoue depuis quelques jours Pouvez-vous intervenir rapidement ?,Logiciel,Moyenne,Support Applicatif
+298,la connexion VPN ne fonctionne plus depuis hier Merci d'avance.,Réseau,Moyenne,Équipe Réseau
+299,"Madame, Monsieur, le switch du couloir ne fonctionne plus depuis lundi toute la salle est concernée Merci d'avance.",Réseau,Haute,Équipe Réseau
+300,Word est très lent ce matin,Logiciel,Moyenne,Support Applicatif
