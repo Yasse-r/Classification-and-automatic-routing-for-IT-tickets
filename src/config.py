@@ -9,3 +9,5 @@ REPORT_DIR = ROOT / "reports"
 TEXT_COL = "texte"       
 LABEL_COL = "categorie"  
 MODEL_TEXT_COL = "texte_stem"
+CONFIDENCE_THRESHOLD = 0.45
+FALLBACK_TEAM = "File de tri manuel"
